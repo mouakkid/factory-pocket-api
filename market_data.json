@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-05T07:30:14.668962+00:00",
+  "last_update": "2026-12-05T17:05:10.619282+00:00",
   "totalItems": 31,
   "indices": [
     {
@@ -79,8 +79,8 @@
     {
       "ticker": "USDCNY=X",
       "name": "USD / CNY",
-      "price": 6.6693,
-      "trend": 0.14,
+      "price": 6.6548,
+      "trend": -0.08,
       "currency": null,
       "unit": null
     },
@@ -266,7 +266,7 @@
     "JPY": 160.935,
     "CAD": 1.4234,
     "AUD": 1.5184,
-    "CNY": 6.6693,
+    "CNY": 6.6548,
     "CHF": 0.8529,
     "HKD": 7.8346,
     "SGD": 1.2951,
