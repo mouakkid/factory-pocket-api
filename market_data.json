@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-26T20:47:34.724472+00:00",
+  "last_update": "2026-12-27T00:36:14.469383+00:00",
   "totalItems": 31,
   "indices": [
     {
@@ -71,8 +71,8 @@
     {
       "ticker": "GBPUSD=X",
       "name": "GBP / USD",
-      "price": 1.275,
-      "trend": -0.37,
+      "price": 1.2796,
+      "trend": 0.36,
       "currency": null,
       "unit": null
     },
@@ -262,7 +262,7 @@
   "rates": {
     "USD": 1.0,
     "EUR": 0.9368,
-    "GBP": 0.7843,
+    "GBP": 0.7815,
     "JPY": 161.809,
     "CAD": 1.4341,
     "AUD": 1.5324,
