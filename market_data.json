@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-27T07:03:04.916689+00:00",
+  "last_update": "2026-12-27T14:27:54.243916+00:00",
   "totalItems": 31,
   "indices": [
     {
@@ -229,8 +229,8 @@
     {
       "ticker": "CT=F",
       "name": "Cotton #2",
-      "price": 88.28,
-      "trend": -1.31,
+      "price": 88.19,
+      "trend": -1.41,
       "currency": null,
       "unit": "¢/lb"
     },
